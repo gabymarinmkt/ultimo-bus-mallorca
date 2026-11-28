@@ -10,7 +10,7 @@
 4. **Qué he construido y cómo se usa:** una página responsive sin registro. Cambia origen, destino, fin de turno y número de personas; pulsa **Encontrar mi ruta** y filtra los resultados por trayecto compartido, transporte público o taxi.
 5. **Qué mejora:** en el ejemplo precargado, compartir se estima en **4 € por persona frente a 45 € por un taxi individual**: una diferencia ilustrativa de **41 € por vuelta**. La demo hace visible esa comparación y recalcula la hora de salida (15 minutos después del turno). No es un ahorro medido en viajes reales.
 6. **Qué es simulado o aún no funciona:** todos los horarios, precios, duración, plazas y trayectos son datos de demostración. No consulta operadores ni tráfico, no verifica el último bus, no encuentra compañeros reales, no confirma plazas ni permite reservar o pagar. El ahorro es una comparación entre esos valores ficticios, no un resultado garantizado.
-7. **Cómo probarlo:** abre `index.html` en un navegador moderno o usa la demo publicada cuando esté disponible. El caso inicial Santa Catalina → Inca, turno 23:30, está precargado para enseñar el resultado sin escribir nada.
+7. **Cómo probarlo:** abre la [demo en GitHub Pages](https://gabymarinmkt.github.io/ultimo-bus-mallorca/) o `index.html` en un navegador moderno. El caso inicial Santa Catalina → Inca, turno 23:30, está precargado para enseñar el resultado sin escribir nada.
 
 ## Demo de 30 segundos
 
@@ -22,7 +22,7 @@
 
 ## Ejecución local
 
-No requiere instalación, servidor, cuenta ni API: abre `index.html` directamente. Para publicar como sitio estático, sirve este directorio desde GitHub Pages.
+No requiere instalación, servidor, cuenta ni API: abre `index.html` directamente. La [demo pública](https://gabymarinmkt.github.io/ultimo-bus-mallorca/) se publica automáticamente desde la rama `main` con GitHub Actions y GitHub Pages.
 
 ## Alcance
 
